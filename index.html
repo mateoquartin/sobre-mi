@@ -1757,7 +1757,7 @@
       entries.forEach(entry => {
         if (entry.isIntersecting) {
           const stats = entry.target.querySelectorAll('.stat-item h3');
-          const values = [5, 3, 3];
+          const values = [2, 3, 3];
           const suffixes = ['+', '+', ''];
           stats.forEach((stat, i) => animateCounter(stat, values[i], suffixes[i]));
           statsObserver.unobserve(entry.target);
